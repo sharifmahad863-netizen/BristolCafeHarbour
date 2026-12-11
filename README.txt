@@ -1,0 +1,1 @@
+Unit 15 Workshop 2 — three-page café template. Open index.html in a browser or use VS Code Live Server. All three HTML files link to style.css. The contact form is a visual demonstration only; it does not send messages.

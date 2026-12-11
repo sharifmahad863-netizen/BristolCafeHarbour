@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Bristol Brew Café</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Bristol Brew Café</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Contact us</h2>
+      <p>Fictional location: Bristol city centre.</p>
+      <p>Opening hours: Monday–Saturday, 9am–5pm.</p>
+      <form action="#" method="get">
+        <div class="field">
+          <label for="visitor-name">Your name</label>
+          <input id="visitor-name" name="visitor-name" type="text" required>
+        </div>
+        <div class="field">
+          <label for="visitor-email">Email address</label>
+          <input id="visitor-email" name="visitor-email" type="email" required>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit">Send message</button>
+      </form>
+      <p class="note">Demo only: this form does not send messages.</p>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Bristol Brew Café · Classroom project</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
